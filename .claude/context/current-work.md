@@ -1,5 +1,5 @@
 ---
-generated-from-commit: f8a0c3d0d692fe9c32b6b89e3902fa4d2dfa53c8
+generated-from-commit: 8221af3f21c2797d3b62c34341a6874baffae11b
 generated-from-branch: main
 generated-date: 2026-06-15
 covers-paths:

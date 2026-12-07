@@ -6,7 +6,7 @@
 
 ```
 Branch attivo:         main
-Commit di riferimento: 52a50df (verificare con git log: potrebbe essere avanzato, questo file
+Commit di riferimento: 0828ee3 (verificare con git log: potrebbe essere avanzato, questo file
                        viene aggiornato meno spesso dei commit)
 Data snapshot:         2026-09-28
 ```

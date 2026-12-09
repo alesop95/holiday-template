@@ -2,6 +2,10 @@
 
 > Append-only, in ordine cronologico inverso (la voce più recente in alto). Ogni passo significativo di codice e ogni intervento manuale rilevante lascia una voce con data, file toccati, motivo e commit di riferimento.
 
+## 2026-12-09 - Ancora di current-work.md riportata dentro la storia
+
+`current-work.md` era ancorata a `270fc1dd`, un hash con un carattere sbagliato: il commit inteso era `270fc1d3` (2026-08-07, «Stampa PDF per ogni scheda, link alle fonti e voci valigia»), che la sanatura del 2026-12-09 ha riscritto in `dbcdad0`, trovato con la commit-map della copia. Ancora di frontmatter e riga dell'indice spostate su `dbcdad0`: stesso commit, quindi nessuna riverifica implicita. Le citazioni di `270fc1d` nella prosa storica restano. Fatto dalla sessione di my-cv.
+
 ## 2026-09-28 - Prompt di ripresa assorbito nelle schede, ripresa dopo il viaggio
 
 Commit: non ancora committato (HEAD resta `52a50df`). File toccati: `CLAUDE.md`, `.claude/context/deployment.md`, `.claude/memory/index.md`, questo file; cancellato `RESUME_PROMPT.md`, che non era tracciato. Motivo: su richiesta esplicita dell'utente, il prompt di ripresa del 2026-08-07 non si tiene come file a parte, e il suo contenuto va nelle schede dove la procedura di ripresa lo cerca. Quasi tutto era già in `index.md`, `current-work.md` e in questo work-log; mancavano tre cose, ora scritte. In `CLAUDE.md` vanno i vincoli: deploy manuali, nessuna scrittura diretta su Firestore, propagazione della shell alle copie dei viaggi con `diff`, e la norma sulle fonti, che si citano dopo averle lette. In `deployment.md` va il comando di deploy di `trips/polignano-2026/` con `--project viaggio-new`, verificato sul suo `.firebaserc`, dove l'alias si chiama `polignano2026`. In `index.md` va il punto di ripresa dopo la fine del viaggio. Corretta per strada una frase superata di `index.md`, che indicava ancora come passo manuale la creazione dei servizi su Render, eseguita il 2026-07-08. Il prompt dava i comandi in due blocchi, PowerShell e bash: non è stato riportato, perché la regola vigente `git-commands-format.md` chiede il solo blocco della macchina in uso.

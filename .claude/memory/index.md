@@ -21,7 +21,7 @@ Nota importante per chi riprende: la storia Git precedente a questo commit è st
 | design-and-security.md | fb591e5 | popolata, committata (hash pre-riscrittura storia, contenuto valido) |
 | deployment.md | fb591e5 | popolata, committata (hash pre-riscrittura storia, contenuto valido) |
 | dev-testing.md | 98e4395 | aggiornata in sessione (2026-07-07), non ancora committata |
-| current-work.md | 270fc1d | aggiornata e riancorata a HEAD in sessione (2026-08-07) |
+| current-work.md | dbcdad0 | aggiornata e riancorata a HEAD in sessione (2026-08-07) |
 | roadmap.md | 98e4395 | aggiornata in sessione (2026-07-07), non ancora committata |
 
 ## Punto di ripresa

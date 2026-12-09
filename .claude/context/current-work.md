@@ -8,7 +8,7 @@ covers-paths:
   - services/flight-search/**
   - README.md
   - .gitignore
-last-verified-commit: 270fc1dd
+last-verified-commit: dbcdad0fc149ebc26750b3f36502080976aa8d78
 stato: in corso
 ---
 
